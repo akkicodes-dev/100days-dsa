@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/akkicodes-dev/100days-dsa/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/akkicodes-dev/100days-dsa/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/akkicodes-dev/100days-dsa/tree/master/0198-house-robber) |
+| [0229-majority-element-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/akkicodes-dev/100days-dsa/tree/master/0239-sliding-window-maximum) |
 | [0416-partition-equal-subset-sum](https://github.com/akkicodes-dev/100days-dsa/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0518-coin-change-ii) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/akkicodes-dev/100days-dsa/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/akkicodes-dev/100days-dsa/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/akkicodes-dev/100days-dsa/tree/master/0205-isomorphic-strings) |
+| [0229-majority-element-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/akkicodes-dev/100days-dsa/tree/master/0242-valid-anagram) |
 | [0676-implement-magic-dictionary](https://github.com/akkicodes-dev/100days-dsa/tree/master/0676-implement-magic-dictionary) |
 | [0791-custom-sort-string](https://github.com/akkicodes-dev/100days-dsa/tree/master/0791-custom-sort-string) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/akkicodes-dev/100days-dsa/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/akkicodes-dev/100days-dsa/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/akkicodes-dev/100days-dsa/tree/master/0179-largest-number) |
+| [0229-majority-element-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/akkicodes-dev/100days-dsa/tree/master/0242-valid-anagram) |
 | [0539-minimum-time-difference](https://github.com/akkicodes-dev/100days-dsa/tree/master/0539-minimum-time-difference) |
 | [0791-custom-sort-string](https://github.com/akkicodes-dev/100days-dsa/tree/master/0791-custom-sort-string) |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akkicodes-dev/100days-dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0229-majority-element-ii) |
 | [0912-sort-an-array](https://github.com/akkicodes-dev/100days-dsa/tree/master/0912-sort-an-array) |
 | [1655-distribute-repeating-integers](https://github.com/akkicodes-dev/100days-dsa/tree/master/1655-distribute-repeating-integers) |
 ## Backtracking
@@ -508,4 +512,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/akkicodes-dev/100days-dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
