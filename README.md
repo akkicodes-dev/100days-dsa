@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/akkicodes-dev/100days-dsa/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/akkicodes-dev/100days-dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/akkicodes-dev/100days-dsa/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/akkicodes-dev/100days-dsa/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/akkicodes-dev/100days-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/akkicodes-dev/100days-dsa/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/akkicodes-dev/100days-dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/akkicodes-dev/100days-dsa/tree/master/0015-3sum) |
 | [0061-rotate-list](https://github.com/akkicodes-dev/100days-dsa/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/akkicodes-dev/100days-dsa/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/akkicodes-dev/100days-dsa/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/akkicodes-dev/100days-dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0142-linked-list-cycle-ii) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/akkicodes-dev/100days-dsa/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/akkicodes-dev/100days-dsa/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/akkicodes-dev/100days-dsa/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/akkicodes-dev/100days-dsa/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/akkicodes-dev/100days-dsa/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/akkicodes-dev/100days-dsa/tree/master/0179-largest-number) |
@@ -515,4 +518,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/akkicodes-dev/100days-dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/akkicodes-dev/100days-dsa/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/akkicodes-dev/100days-dsa/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/akkicodes-dev/100days-dsa/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
